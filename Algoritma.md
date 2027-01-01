@@ -1,6 +1,5 @@
 Rumus dan Algoritma Integrasi Numerik
 
-
 1. Algoritma Trapesium
 
 Sumber: Materi dosen
